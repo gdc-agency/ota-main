@@ -1,0 +1,6 @@
+{
+  "name": "Online Tutors Assist",
+  "description": "Professional online tutoring and academic support platform connecting students with qualified subject specialists for 1-on-1 tutoring, homework guidance, exam prep, and STEM support across 50+ academic fields.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
